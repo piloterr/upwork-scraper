@@ -97,10 +97,10 @@ type UpworkFreelancer = {
   user_id?: string;
   currency?: string;
   location?: string;
-  username?: unknown;
+  username?: string;
   verified?: boolean;
   is_agency?: boolean;
-  profile_id?: string;
+  profile_id?: unknown;
   agency_name?: string;
   description?: string;
   hourly_rate?: number;
@@ -178,10 +178,10 @@ Response shape with placeholder values — field names follow the API reference.
 | `user_id` | string |  |
 | `currency` | string |  |
 | `location` | string |  |
-| `username` | object |  |
+| `username` | string |  |
 | `verified` | boolean |  |
 | `is_agency` | boolean |  |
-| `profile_id` | string |  |
+| `profile_id` | object |  |
 | `agency_name` | string |  |
 | `description` | string |  |
 | `hourly_rate` | integer |  |
