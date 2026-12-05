@@ -181,7 +181,7 @@ Response shape with placeholder values — field names follow the API reference.
 | `username` | string |  |
 | `verified` | boolean |  |
 | `is_agency` | boolean |  |
-| `profile_id` | object |  |
+| `profile_id` | null |  |
 | `agency_name` | string |  |
 | `description` | string |  |
 | `hourly_rate` | integer |  |
@@ -353,15 +353,15 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].duration` | string |  |
 | `results[].job_type` | string |  |
 | `results[].posted_at` | string |  |
-| `results[].budget_max` | object |  |
+| `results[].budget_max` | null |  |
 | `results[].budget_min` | integer |  |
 | `results[].posted_ago` | string |  |
 | `results[].description` | string |  |
 | `results[].listing_url` | string |  |
-| `results[].hours_per_week` | object |  |
+| `results[].hours_per_week` | null |  |
 | `results[].experience_level` | string |  |
 | `pagination` | object |  |
-| `pagination.next` | object |  |
+| `pagination.next` | null |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
 | `pagination.total_pages` | integer |  |
@@ -496,7 +496,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `name` | string |  |
 | `results[]` | object[] |  |
 | `results[].title` | string |  |
-| `results[].rating` | object |  |
+| `results[].rating` | null |  |
 | `results[].currency` | string |  |
 | `results[].image_url` | string |  |
 | `results[].price_from` | integer |  |
@@ -504,11 +504,11 @@ Example response from the API reference, abridged — real values depend on the 
 | `results[].listing_url` | string |  |
 | `category` | string |  |
 | `pagination` | object |  |
-| `pagination.next` | object |  |
+| `pagination.next` | null |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
-| `pagination.total_pages` | object |  |
-| `pagination.total_results` | object |  |
+| `pagination.total_pages` | null |  |
+| `pagination.total_results` | null |  |
 
 ## Upwork Services Info API
 
