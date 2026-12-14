@@ -420,8 +420,8 @@ type UpworkServices = {
     next?: unknown;
     page?: number;
     per_page?: number;
-    total_pages?: unknown;
-    total_results?: unknown;
+    total_pages?: number;
+    total_results?: number;
   };
 };
 
@@ -460,7 +460,7 @@ Example response from the API reference, abridged — real values depend on the 
   "name": "Mobile Apps",
   "results": [
     {
-      "title": "Mobile App Development | Android Apps | iOS Apps | Flutter Application DevMobile App Development | Android Apps | iOS Apps | Flutter Appl…",
+      "title": "Mobile App Development | Android Apps | iOS Apps | Flutter Application Dev",
       "rating": null,
       "currency": "USD",
       "image_url": "https://res.cloudinary.com/upwork-cloud/image/upload/c_scale,w_400/v1765222199/catalog/1403673770703212544/lxul06rynupzvk1jkz8s.jpg",
@@ -469,7 +469,7 @@ Example response from the API reference, abridged — real values depend on the 
       "listing_url": "https://www.upwork.com/services/product/development-it-mobile-app-developer-android-ios-flutter-application-hybrid-apps-1403673770703212544"
     },
     {
-      "title": "Mobile App Developer, Android, iOS App Development in Flutter, App DesignerMobile App Developer, Android, iOS App Development in Flutter,…",
+      "title": "Mobile App Developer, Android, iOS App Development in Flutter, App Designer",
       "rating": null,
       "currency": "USD",
       "image_url": "https://res.cloudinary.com/upwork-cloud/image/upload/c_scale,w_400/v1750666442/catalog/1784861153261067753/p9oduz9tvcfgpomnqqow.jpg",
@@ -483,8 +483,8 @@ Example response from the API reference, abridged — real values depend on the 
     "next": null,
     "page": 1,
     "per_page": 24,
-    "total_pages": null,
-    "total_results": null
+    "total_pages": 1306,
+    "total_results": 31323
   }
 }
 ```
@@ -507,8 +507,8 @@ Example response from the API reference, abridged — real values depend on the 
 | `pagination.next` | null |  |
 | `pagination.page` | integer |  |
 | `pagination.per_page` | integer |  |
-| `pagination.total_pages` | null |  |
-| `pagination.total_results` | null |  |
+| `pagination.total_pages` | integer |  |
+| `pagination.total_results` | integer |  |
 
 ## Upwork Services Info API
 
@@ -744,12 +744,12 @@ Use Piloterr from your own language with a typed client:
 
 ## Related scrapers
 
+- [Capterra Scraper API](https://github.com/piloterr/capterra-scraper)
+- [ClearedJobs Scraper API](https://github.com/piloterr/clearedjobs-scraper)
 - [Company Database Scraper API](https://github.com/piloterr/company-data-api)
 - [Crunchbase Scraper API](https://github.com/piloterr/crunchbase-scraper)
 - [Europages Scraper API](https://github.com/piloterr/europages-scraper)
 - [Fiverr Scraper API](https://github.com/piloterr/fiverr-scraper)
-- [G2 Scraper API](https://github.com/piloterr/g2-scraper)
-- [GitHub Scraper API](https://github.com/piloterr/github-scraper)
 - [All Piloterr scrapers on GitHub](https://github.com/piloterr)
 
 ## Support
