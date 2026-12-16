@@ -17,10 +17,10 @@ Use it for lead generation, CRM enrichment, market mapping, investment research 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Upwork Freelancer API](#upwork-freelancer-api) | `/v2/upwork/freelancer` | 2 | Upwork Freelancer API |
-| [Upwork Jobs API](#upwork-jobs-api) | `/v2/upwork/jobs` | 2 | Upwork Jobs API |
-| [Upwork Services API](#upwork-services-api) | `/v2/upwork/services` | 2 | Upwork Services API |
-| [Upwork Services Info API](#upwork-services-info-api) | `/v2/upwork/services/info` | 2 | Upwork Services Info API |
+| [Upwork Freelancer API](#upwork-freelancer-api) | `/v2/upwork/freelancer` | 200 | Upwork Freelancer API |
+| [Upwork Jobs API](#upwork-jobs-api) | `/v2/upwork/jobs` | 200 | Upwork Jobs API |
+| [Upwork Services API](#upwork-services-api) | `/v2/upwork/services` | 200 | Upwork Services API |
+| [Upwork Services Info API](#upwork-services-info-api) | `/v2/upwork/services/info` | 200 | Upwork Services Info API |
 
 ## Table of contents
 
@@ -55,7 +55,7 @@ pip install requests        # Python
 
 Upwork Freelancer API: fetch public freelancer profile data from a profile ID, username or URL. Returns bio, hourly rate, skills, ratings and agency info via browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/upwork/freelancer` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/upwork/freelancer` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -194,7 +194,7 @@ Response shape with placeholder values — field names follow the API reference.
 
 Upwork Jobs API: search freelance job listings by skill slug or URL. Returns budgets, skills, experience level and pagination via browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/upwork/jobs` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/upwork/jobs` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -371,7 +371,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Upwork Services API: browse Project Catalog listings by category slug or URL. Returns prices, product IDs and pagination via browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/upwork/services` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/upwork/services` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -514,7 +514,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 Upwork Services Info API: fetch Project Catalog product details from a product URL. Returns packages, pricing, seller, media and breadcrumbs via browser rendering.
 
-`GET | POST https://api.piloterr.com/v2/upwork/services/info` · **2 credits per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/upwork/services/info` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -712,7 +712,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/upwork/freelancer` **2**, `/v2/upwork/jobs` **2**, `/v2/upwork/services` **2**, `/v2/upwork/services/info` **2**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/upwork/freelancer` **200**, `/v2/upwork/jobs` **200**, `/v2/upwork/services` **200**, `/v2/upwork/services/info` **200**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Upwork API return?
 
