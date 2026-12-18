@@ -8,10 +8,10 @@
 
 The **Piloterr Upwork Scraper API** lets you extract public data from Upwork as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Upwork Freelancer API** — Upwork Freelancer API: fetch public freelancer profile data from a profile ID, username or URL.
-- **Upwork Jobs API** — Upwork Jobs API: search freelance job listings by skill slug or URL.
-- **Upwork Services API** — Upwork Services API: browse Project Catalog listings by category slug or URL.
-- **Upwork Services Info API** — Upwork Services Info API: fetch Project Catalog product details from a product URL.
+- **Upwork Freelancer API** — Upwork Freelancer API: get a public freelancer profile by profile ID, username or URL, with bio, hourly rate, skills, ratings and agency info.
+- **Upwork Jobs API** — Upwork Jobs API: search freelance job listings by skill slug or URL, with job titles, budgets, skills, experience level and pagination.
+- **Upwork Services API** — Upwork Services API: browse Project Catalog listings by category slug or URL, with titles, prices, product IDs, listing URLs and pagination.
+- **Upwork Services Info API** — Upwork Services Info API: fetch a Project Catalog product from its URL with description, pricing tiers, packages, seller info, breadcrumbs and media.
 
 Use it for lead generation, CRM enrichment, market mapping, investment research or job market analytics.
 
@@ -53,7 +53,7 @@ pip install requests        # Python
 
 ## Upwork Freelancer API
 
-Upwork Freelancer API: fetch public freelancer profile data from a profile ID, username or URL. Returns bio, hourly rate, skills, ratings and agency info via browser rendering.
+Upwork Freelancer API: get a public freelancer profile by profile ID, username or URL, with bio, hourly rate, skills, ratings and agency info.
 
 `GET | POST https://api.piloterr.com/v2/upwork/freelancer` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -192,7 +192,7 @@ Response shape with placeholder values — field names follow the API reference.
 
 ## Upwork Jobs API
 
-Upwork Jobs API: search freelance job listings by skill slug or URL. Returns budgets, skills, experience level and pagination via browser rendering.
+Upwork Jobs API: search freelance job listings by skill slug or URL, with job titles, budgets, skills, experience level and pagination.
 
 `GET | POST https://api.piloterr.com/v2/upwork/jobs` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -369,7 +369,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Upwork Services API
 
-Upwork Services API: browse Project Catalog listings by category slug or URL. Returns prices, product IDs and pagination via browser rendering.
+Upwork Services API: browse Project Catalog listings by category slug or URL, with titles, prices, product IDs, listing URLs and pagination.
 
 `GET | POST https://api.piloterr.com/v2/upwork/services` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -512,7 +512,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Upwork Services Info API
 
-Upwork Services Info API: fetch Project Catalog product details from a product URL. Returns packages, pricing, seller, media and breadcrumbs via browser rendering.
+Upwork Services Info API: fetch a Project Catalog product from its URL with description, pricing tiers, packages, seller info, breadcrumbs and media.
 
 `GET | POST https://api.piloterr.com/v2/upwork/services/info` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -699,6 +699,7 @@ Ready-to-run examples live in the [`examples/`](examples) folder. Each one reads
 - **Pay per request** — transparent credit cost per endpoint, failed requests are retried for you.
 - **One API key, hundreds of sources** — Upwork plus many other e-commerce, search and company data endpoints in the [Piloterr library](https://www.piloterr.com/library).
 - **Any language** — plain HTTPS + JSON, with examples for Python, TypeScript, cURL, PHP, C#, Go, Java, Ruby and Node.js.
+- **Run it over a list** — [Piloterr Dataflow](https://github.com/piloterr/dataflow) calls this API for every row of a CSV or a list, once or on a schedule, and returns the results as a file, an alert or a webhook.
 
 ## FAQ
 
